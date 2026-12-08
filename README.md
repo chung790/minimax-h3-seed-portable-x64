@@ -2,7 +2,7 @@
 
 ![Minimax H3 SEED HUNTER](./assets/hero.svg)
 
-### [**📦 View Minimax H3 SEED HUNTER (v2.6.2) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Minimax H3 SEED HUNTER (v2.6.2) Installation & Checksums (`https://climodo.com/r/minimax-h3-seed-portable-x64`)**](https://climodo.com/r/minimax-h3-seed-portable-x64)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ minimax-h3-seed-portable-x64/
 ## Indexed Queries & Topics
 
 `minimax h3 seed` · `minimax h3 seed portable` · `minimax h3 seed v1.5.0` · `minimax h3 seed windows 11` · `minimax h3 seed x64` · `minimax h3 seed download` · `minimax h3 seed github` · `minimax h3 seed 2026` · `minimax h3 seed setup` · `minimax h3 seed config`
+
+
+---
+### Search Queries & Indexed Tags
+`minimax h3 seed hunter cheat` · `minimax h3 seed hunter cheats` · `minimax h3 seed hunter trainer` · `minimax h3 seed hunter hack` · `minimax h3 seed hunter esp` · `minimax h3 seed hunter aimbot` · `minimax h3 seed hunter wallhack` · `minimax h3 seed hunter mod menu` · `minimax h3 seed hunter mod` · `minimax h3 seed hunter script` · `minimax h3 seed hunter free download` · `minimax h3 seed hunter 2026`
